@@ -2,7 +2,7 @@ import os
 import logging
 from datetime import datetime
 import structlog
-#test add to code 
+#test add to code as the github action is not working
 class CustomLogger:
     def __init__(self, log_dir="logs"):
         # Ensure logs directory exists
